@@ -1,0 +1,1 @@
+# Lern_Go_mit_Finportfolio
